@@ -85,7 +85,8 @@ export const projects = [
       'Automated student ID generation and enrollment notifications.',
     ],
     stack: ['Java', 'Spring Boot', 'React.js', 'MySQL', 'JWT', 'Razorpay'],
-    links: [{ label: 'Live project', url: 'https://foodiehub-frontend-uk4j.onrender.com/' }],
+    links: [{ label: 'Live project', url: 'https://ssa-admin-frontend.onrender.com/' }],
+    links: [{ label: 'Live project', url: 'https://ssa-student-frontend.onrender.com/' }],
   },
   {
     title: 'Digital Bank Account Ledger',
