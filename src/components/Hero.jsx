@@ -62,6 +62,9 @@ export default function Hero() {
             <a className="btn btn-primary" href="#projects">
               View projects <Icon name="right" size={16} />
             </a>
+            <a className="btn btn-ghost" href="/Mohammed-Nihaal-FullStack-Developer (1)" download="Mohammed-Nihaal-Resume.pdf">
+             ⭳ Download my resume
+            </a>
             <a className="btn btn-ghost" href="#contact">
               Get in touch
             </a>

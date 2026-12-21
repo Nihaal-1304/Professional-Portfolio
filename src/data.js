@@ -69,7 +69,7 @@ export const projects = [
       'Integrated Razorpay payments with persistent cart and order management; deployed on Render with a cloud-hosted database.',
     ],
     stack: ['React', 'Java', 'Spring Boot', 'Spring Security', 'MySQL', 'REST API'],
-    links: [{ label: 'Live project', url: '' }],
+    links: [{ label: 'Live project', url: 'https://foodiehub-frontend-uk4j.onrender.com/' }],
     featured: true,
   },
   {
@@ -85,7 +85,7 @@ export const projects = [
       'Automated student ID generation and enrollment notifications.',
     ],
     stack: ['Java', 'Spring Boot', 'React.js', 'MySQL', 'JWT', 'Razorpay'],
-    links: [{ label: 'Live project', url: '' }],
+    links: [{ label: 'Live project', url: 'https://foodiehub-frontend-uk4j.onrender.com/' }],
   },
   {
     title: 'Digital Bank Account Ledger',
@@ -99,7 +99,7 @@ export const projects = [
       'Added input sanitization, FluentValidation and centralized exception-handling middleware for data integrity and reliable error handling.',
     ],
     stack: ['ASP.NET Core', 'C#', 'Entity Framework Core', 'SQL Server', 'JavaScript'],
-    links: [{ label: 'View on GitHub', url: '', icon: 'github' }],
+    links: [{ label: 'View on GitHub', url: 'https://github.com/Nihaal-1304/digital-bank-ledger', icon: 'github' }],
   },
   {
     title: 'Laser-Based Intrusion Detection',
